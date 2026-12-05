@@ -1,6 +1,6 @@
 # Stretch Terminal Background
 
-English | [中文](README_CN.md)
+English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
 
 Stretch the terminal background image to 100% instead of the default cover mode.
 
