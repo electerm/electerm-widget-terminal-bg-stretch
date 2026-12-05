@@ -1,6 +1,6 @@
 # 拉伸终端背景图
 
-[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | 中文
 
 把终端背景图拉伸到 100%，而不是默认的封面（cover）模式。
 
